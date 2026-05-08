@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 500px;
+}
+
+/* HEADER */
+.header {
+  background: #ddd;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.switch {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+/* CARD */
+.card {
+  background: #eaeaea;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#refresh {
+  background: gold;
+}
+
+.green {
+  background: green;
+  color: white;
+}
+
+.gray {
+  background: gray;
+  color: white;
+}
+
+/* DASHBOARD */
+.dash-box {
+  background: #ddd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+}
+
+/* DARK MODE */
+.dark {
+  background: #1c1c1c;
+  color: white;
+}
+
+.dark .card {
+  background: #2b2b2b;
+}
+
+.dark .header {
+  background: #333;
+}
